@@ -1,8 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A855F7,100:6366F1&height=220&section=header&text=Youssef%20Ben%20Lallahom&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20Engineering%20Student%20%7C%20Building%20Intelligent%20Systems&descSize=18&descAlignY=55&descColor=E0E7FF" />
+<!-- Custom Animated Header -->
+<div align="center">
+  <img src="./assets/header.svg" width="100%" alt="Youssef Ben Lallahom — AI Engineering Student" />
+</div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=650&height=28&lines=GenAI+Engineer+%E2%9A%A1+Crafting+RAG+Copilots+%26+Agentic+Systems;LLM+Orchestration+%C2%B7+Multi-Agent+AI+%C2%B7+Retrieval-Augmented+Generation;CrewAI+%C2%B7+LangGraph+%C2%B7+GraphRAG+%C2%B7+Agentic+RAG+%C2%B7+Azure+OpenAI)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A855F7&center=true&vCenter=true&repeat=true&width=700&height=28&lines=%E2%9A%A1+GenAI+Engineer+%E2%80%94+Crafting+RAG+Copilots+%26+Agentic+Systems;%F0%9F%A7%A0+LLM+Orchestration+%C2%B7+Multi-Agent+AI+%C2%B7+Retrieval-Augmented+Generation;%F0%9F%94%97+CrewAI+%C2%B7+LangGraph+%C2%B7+GraphRAG+%C2%B7+Agentic+RAG+%C2%B7+Azure+OpenAI)](https://git.io/typing-svg)
 
 <br/>
 
@@ -13,11 +16,9 @@
 
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🧑‍💻 About Me
-
-
 
 ```yaml
 name: Youssef Ben Lallahom
@@ -39,11 +40,9 @@ fields_of_interest:
 fun_fact: "I debug in my dreams 🧠💤"
 ```
 
-<br/>
-
 > *AI Engineering student at ESPRIT with hands-on experience integrating LLMs, RAG agents, and computer vision into scalable, production-ready applications. Passionate about pushing the boundaries of what autonomous AI systems can achieve — from building RAG copilots over enterprise-grade documentation at EY, to orchestrating multi-agent platforms that automate complex workflows.*
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🛠️ Tech Stack
 
@@ -97,7 +96,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🚀 Featured Projects
 
@@ -168,7 +167,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 </table>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
 
 ## 📜 Certifications
 
@@ -187,7 +186,15 @@ fun_fact: "I debug in my dreams 🧠💤"
 </p>
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=youssefbenlallahom&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
+</div>
+
+<img src="./assets/divider.svg" width="100%" />
 
 ## 📊 GitHub Analytics
 
@@ -202,7 +209,7 @@ fun_fact: "I debug in my dreams 🧠💤"
   <img width="60%" src="https://streak-stats.demolab.com?user=youssefbenlallahom&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=6366F1&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub Streak" />
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🐍 Contribution Graph
 
@@ -249,9 +256,5 @@ jobs:
 
 </details>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A855F7,100:6366F1&height=120&section=footer" width="100%" />
-</div>
+<!-- Footer -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A855F7,100:6366F1&height=120&section=footer" width="100%" />

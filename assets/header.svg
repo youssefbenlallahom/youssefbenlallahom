@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1117">
+        <animate attributeName="stop-color" values="#0D1117;#1a1040;#0D1117" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#1a1040">
+        <animate attributeName="stop-color" values="#1a1040;#0D1117;#1a1040" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#0f1729">
+        <animate attributeName="stop-color" values="#0f1729;#1a1040;#0f1729" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#6366F1;#818CF8;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#6366F1">
+        <animate attributeName="stop-color" values="#6366F1;#818CF8;#A855F7;#6366F1" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#818CF8">
+        <animate attributeName="stop-color" values="#818CF8;#A855F7;#6366F1;#818CF8" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="url(#bg)" rx="0"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.04">
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(60,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(120,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(180,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(240,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(300,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(360,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(420,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(480,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(540,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(600,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(660,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(720,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(780,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(840,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(900,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(960,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1020,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1080,0)"/>
+    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1140,0)"/>
+    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,40)"/>
+    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,100)"/>
+    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,160)"/>
+    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,220)"/>
+  </g>
+
+  <!-- Floating particles -->
+  <circle cx="100" cy="50" r="2" fill="#A855F7" opacity="0.6">
+    <animate attributeName="cy" values="50;30;50" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="250" cy="200" r="1.5" fill="#6366F1" opacity="0.5">
+    <animate attributeName="cy" values="200;180;200" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="400" cy="80" r="2.5" fill="#818CF8" opacity="0.4">
+    <animate attributeName="cy" values="80;55;80" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="700" cy="230" r="1.8" fill="#A855F7" opacity="0.5">
+    <animate attributeName="cy" values="230;210;230" dur="4.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="900" cy="60" r="2" fill="#6366F1" opacity="0.4">
+    <animate attributeName="cy" values="60;40;60" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1050" cy="180" r="1.5" fill="#818CF8" opacity="0.5">
+    <animate attributeName="cy" values="180;160;180" dur="3.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="150" cy="140" r="1" fill="#C084FC" opacity="0.3">
+    <animate attributeName="cy" values="140;125;140" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="550" cy="40" r="1.8" fill="#A78BFA" opacity="0.35">
+    <animate attributeName="cy" values="40;25;40" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1100" cy="100" r="1.2" fill="#C084FC" opacity="0.3">
+    <animate attributeName="cy" values="100;85;100" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="800" cy="140" r="2" fill="#7C3AED" opacity="0.25">
+    <animate attributeName="cy" values="140;120;140" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Horizontal glowing line -->
+  <line x1="200" y1="170" x2="1000" y2="170" stroke="url(#textGrad)" stroke-width="0.8" opacity="0.3">
+    <animate attributeName="opacity" values="0.1;0.35;0.1" dur="4s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Name text with glow -->
+  <text x="600" y="95" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="url(#textGrad)" filter="url(#glow)">
+    Youssef Ben Lallahom
+    <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
+  </text>
+
+  <!-- Role subtitle -->
+  <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" fill="#C9D1D9" opacity="0" letter-spacing="2">
+    AI Engineering Student  ·  ESPRIT, Tunisia
+    <animate attributeName="opacity" values="0;0;0.85" dur="2.5s" fill="freeze"/>
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#A855F7" opacity="0" letter-spacing="1">
+    RAG Copilots  ·  Multi-Agent Systems  ·  LLM Orchestration  ·  Agentic RAG
+    <animate attributeName="opacity" values="0;0;0;0.9" dur="3.5s" fill="freeze"/>
+  </text>
+
+  <!-- Tech tags -->
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;0;0;0.7" dur="4.5s" fill="freeze"/>
+
+    <rect x="280" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="320" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">CrewAI</text>
+
+    <rect x="380" y="225" width="95" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="427" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">LangGraph</text>
+
+    <rect x="495" y="225" width="95" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="542" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">GraphRAG</text>
+
+    <rect x="610" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="650" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Qdrant</text>
+
+    <rect x="710" y="225" width="100" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="760" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Azure OpenAI</text>
+
+    <rect x="830" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
+    <text x="870" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Python</text>
+  </g>
+
+  <!-- Bottom gradient fade -->
+  <rect y="260" width="100%" height="20" fill="url(#bg)" opacity="0.8"/>
+</svg>
