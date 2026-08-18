@@ -188,73 +188,31 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 <img src="./assets/divider.svg" width="100%" />
 
-## 🏆 GitHub Trophies
+## 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=youssefbenlallahom&theme=algolia&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub Trophies" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" />
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=youssefbenlallahom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=6366F1&text_color=C9D1D9&ring_color=A855F7" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=youssefbenlallahom&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=C9D1D9&langs_count=8" alt="Top Languages" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=youssefbenlallahom&custom_title=Contribution%20%26%20Commit%20Activity&bg_color=0D1117&color=A855F7&line=6366F1&point=A855F7&area=true&hide_border=true" alt="Activity Graph" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=youssefbenlallahom&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=6366F1&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub Streak" />
+  <img width="80%" src="https://streak-stats.demolab.com?user=youssefbenlallahom&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=6366F1&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub Streak" />
 </div>
 
 <img src="./assets/divider.svg" width="100%" />
 
-## 🐍 Contribution Graph
+## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/youssefbenlallahom/youssefbenlallahom/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/youssefbenlallahom/youssefbenlallahom/output/github-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/youssefbenlallahom/youssefbenlallahom/output/github-snake-dark.svg" />
+    <img alt="Snake animation (will display automatically after your first workflow run)" src="https://raw.githubusercontent.com/youssefbenlallahom/youssefbenlallahom/output/github-snake-dark.svg" />
   </picture>
 </div>
 
-> 💡 *To activate the snake animation, add the GitHub Action workflow below to your profile repo at `.github/workflows/snake.yml`*
-
-<details>
-<summary>📋 Snake Animation Setup (click to expand)</summary>
-
-```yaml
-name: Generate Snake Animation
-
-on:
-  schedule:
-    - cron: "0 0 * * *" # Runs daily at midnight
-  workflow_dispatch:
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake Game
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: youssefbenlallahom
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-</details>
+> ⚡ *The automated workflow is configured in [.github/workflows/snake.yml](file:///.github/workflows/snake.yml). Once pushed to GitHub, go to **Actions → Generate Snake Animation → Run workflow** and the interactive snake will render above!*
 
 <!-- Footer -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:A855F7,100:6366F1&height=120&section=footer" width="100%" />
