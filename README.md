@@ -1,240 +1,149 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                  ANIMATED CYBER HEADER                          -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Youssef Ben Lallahom — AI Engineer" />
+  <img src="./assets/header.svg" width="100%" alt="Youssef Ben Lallahom" />
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=A855F7&center=true&vCenter=true&repeat=true&width=720&height=30&lines=%E2%9A%A1+GenAI+Engineer+%E2%80%94+Crafting+Production+RAG+%26+Agentic+Systems;%F0%9F%A7%A0+Multi-Agent+Swarms+%C2%B7+GraphRAG+%C2%B7+Corrective+RAG+(CRAG);%F0%9F%94%97+CrewAI+%C2%B7+LangGraph+%C2%B7+Qdrant+%C2%B7+Neo4j+%C2%B7+Azure+OpenAI;%F0%9F%91%81%EF%B8%8F+Computer+Vision+%26+VLMs+%C2%B7+YOLOv8+%26+SmolVLM+%C2%B7+PyTorch)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1200&color=A855F7&center=true&vCenter=true&repeat=true&width=700&height=30&lines=Building+Production+RAG+Copilots+%26+Multi-Agent+Swarms;Specialized+in+GraphRAG%2C+Corrective+RAG+%26+Vector+Retrieval;Engineering+Autonomous+AI+Workflows+with+CrewAI+%26+LangGraph;Real-time+Computer+Vision+(YOLOv8+%3C100ms)+%26+Multimodal+VLMs)](https://git.io/typing-svg)
 
 <br/>
 
-<a href="https://linkedin.com/in/youssef-ben-lallahom"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+<a href="https://linkedin.com/in/youssef-ben-lallahom"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
 <a href="https://github.com/youssefbenlallahom"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>&nbsp;
 <a href="mailto:youssefbenlallahom03@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=youssefbenlallahom&style=for-the-badge&color=A855F7&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://img.shields.io/badge/Location-Tunisia%20🇹🇳-1E293B?style=for-the-badge&logoColor=white" alt="Location"/>
 
 </div>
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                  ANIMATED SYSTEM TERMINAL                       -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+---
 
-<div align="center">
-  <img src="./assets/system_terminal.svg" width="100%" alt="System Terminal" />
-</div>
+### 🧑‍💻 Executive Summary
 
-<img src="./assets/divider.svg" width="100%" />
+I am an **AI Engineering Student at ESPRIT** specializing in building production-grade **Generative AI, Agentic RAG, and Multi-Agent Systems**. My work focuses on bridging the gap between cutting-edge foundation models and scalable, low-latency enterprise applications — from architecting multimodal RAG copilots over complex audit documentation at **EY**, to orchestrating autonomous multi-agent boardroom platforms and sub-100ms computer vision pipelines.
 
-## 🧑‍💻 About Me
+* **🎓 Education:** Engineering Student in Artificial Intelligence @ **ESPRIT**, Tunisia
+* **💼 Experience:** AI Engineer Intern @ **EY** (RAG Copilot) · AI & Full-Stack Intern @ **VEO Worldwide Services**
+* **🏛️ Leadership:** Vice President @ **DeepFlow ESPRIT** (AI & Data Science Club)
+* **🎯 Focus Areas:** GraphRAG, Corrective RAG (CRAG), CrewAI/LangGraph Swarms, Vector Search (Qdrant), and LLM Evaluation
 
-```yaml
-name: Youssef Ben Lallahom
-located_in: Tunisia 🇹🇳
-university: ESPRIT — Engineering Student in Artificial Intelligence
-role: AI Engineering Student & Aspiring GenAI / RAG Engineer
+---
 
-currently:
-  working_on: "Enterprise RAG Copilots, GraphRAG & Multi-Agent Swarms"
-  exploring: "Agentic Architectures, Corrective RAG (CRAG) & Vision-Language Models"
-  leading: "Vice President @ DeepFlow ESPRIT (AI Club)"
+### 🚀 Highlighted Engineering Projects
 
-core_focus:
-  - "Generative AI & Enterprise Large Language Models"
-  - "Retrieval-Augmented Generation (Dense, Sparse & GraphRAG)"
-  - "Multi-Agent System Orchestration (CrewAI, LangGraph)"
-  - "High-Speed Computer Vision & Edge AI (YOLOv8 <100ms, OpenCV)"
-
-fun_fact: "I debug multi-agent graphs in my dreams 🧠💤"
-```
-
-> *AI Engineering student at **ESPRIT** with hands-on experience integrating LLMs, RAG agents, knowledge graphs, and computer vision into scalable, production-ready applications. Experienced in developing enterprise-grade RAG copilots over technical documentation at **EY**, architecting multi-agent recruitment platforms at **VEO**, and building autonomous legal compliance swarms.*
-
-<img src="./assets/divider.svg" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--               ANIMATED AGENTIC ARCHITECTURE                     -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## ⚡ Agentic RAG & Multi-Agent Architecture
-
-<div align="center">
-  <img src="./assets/agent_architecture.svg" width="100%" alt="Agentic Architecture Workflow" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                        TECH STACK                               -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## 🛠️ Tech Stack & Ecosystem
-
-<div align="center">
-
-#### 🤖 AI & Machine Learning
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-<img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
-</p>
-
-#### 🧠 LLMs & Agent Frameworks
-<p>
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-<img src="https://img.shields.io/badge/Azure%20AI-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-<img src="https://img.shields.io/badge/CrewAI-FF6B6B?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/LangGraph-2D3748?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
-<img src="https://img.shields.io/badge/Groq%20LPU-F55036?style=for-the-badge&logo=groq&logoColor=white" />
-</p>
-
-#### 🗄️ Vector & Graph Databases
-<p>
-<img src="https://img.shields.io/badge/Qdrant-DC382D?style=for-the-badge&logo=qdrant&logoColor=white" />
-<img src="https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logoColor=white" />
-</p>
-
-#### 🌐 Web & Backend Engineering
-<p>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=websocket&logoColor=white" />
-</p>
-
-#### ⚙️ DevOps & Tooling
-<p>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-</p>
-
-</div>
-
-<img src="./assets/divider.svg" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     FEATURED PROJECTS                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## 🚀 Featured Projects & Experience
-
-<div align="center">
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 Enterprise RAG Copilot — EY
-> End-to-end multimodal RAG copilot over IFRS & IAASB documentation. Combines image extraction, OCR, vision-language captioning, hybrid retrieval (BGE-M3 + BM25 + Qdrant), and LLM-as-a-Judge quality scoring with Langfuse observability.
->
-> `Python` `Qdrant` `BGE-M3` `Azure OpenAI` `Langfuse` `OpenTelemetry`
-
-</td>
-<td width="50%" valign="top">
-
-### 🤝 Multi-Agent Talent Sourcing — VEO
-> Multi-agent AI recruitment platform orchestrating CrewAI agents to analyze candidate skills against custom weighted criteria. Features Azure AI automated PDF parsing, Next.js dashboard, and on-premises LLaMA 4 Maverick inference.
->
-> `FastAPI` `Next.js` `CrewAI` `LLaMA 4` `Azure AI` `WebSockets`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 Nexaura — Multi-Agent Boardroom
-> Startup acceleration platform with a boardroom of 6 autonomous AI agents. Built **ComplianceGuard** — hybrid GraphRAG + Corrective RAG (CRAG) legal auditor assessing 60+ Tunisian laws with Triangulation Scoring.
->
-> `GraphRAG` `CRAG` `Neo4j` `LangGraph` `CrewAI` `Qdrant`
->
-> 🏆 *Top 10 — Bal des Projets Event*
-
-</td>
-<td width="50%" valign="top">
-
-### 🚑 AI Emergency Response System
-> Dual-agent emergency response orchestrator. Features real-time CPR coach using YOLOv8 (<100ms feedback latency), SmolVLM accident video reporting, and full-duplex Voice AI (Azure GPT-Realtime + WebSockets).
->
-> `PyTorch` `YOLOv8` `SmolVLM` `OpenCV` `Azure GPT-Realtime` `CrewAI`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💊 PharmAI Platform
-> Pharmacy intelligence suite: OCR/NLP prescription digitization, YOLOv8 facial skin condition analysis, explainable stock forecasting algorithms, and CrewAI medical chatbot powered by Groq LPU (Llama3-70B).
->
-> `YOLOv8` `CrewAI` `Groq LPU` `Qdrant` `Selenium`
->
-> 🏆 *Top 10 — Bal des Projets Event*
-
-</td>
-<td width="50%" valign="top">
-
-### 🏅 Competitive Hackathon Track Record
-> • **1st Place** — AI Camera Challenge Hackathon  
-> • **2nd Place** — Hack for Smart Insurance with AI (Paris Dauphine × EY)  
-> • **2nd Place** — TuniHack 10.0 Hackathon  
-> • **2nd Place** — Astronomica 4.0 Ideathon  
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🏢 Enterprise Multimodal RAG Copilot · <a href="#">EY</a></h4>
+      <p>Architected an end-to-end RAG copilot over IFRS, IAASB, and technical documentation with rich source citation and document hierarchy preservation.</p>
+      <ul>
+        <li><strong>Ingestion:</strong> Multimodal pipeline extracting images, tables, and charts with vision-language captioning and OCR.</li>
+        <li><strong>Retrieval:</strong> Hybrid search combining dense <code>BGE-M3</code> embeddings, sparse <code>BM25</code>, and <code>Qdrant</code> vector store with neighbour-context expansion.</li>
+        <li><strong>Evaluation:</strong> Rigorous benchmarks (Hit Rate, Recall, Precision, MRR, nDCG) and LLM-as-a-Judge with <code>Langfuse</code> / <code>OpenTelemetry</code> tracing.</li>
+      </ul>
+      <p><code>Python</code> · <code>Qdrant</code> · <code>Azure OpenAI</code> · <code>Langfuse</code> · <code>BGE-M3</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 Nexaura: Multi-Agent Boardroom &amp; GraphRAG</h4>
+      <p>Startup acceleration platform driven by a boardroom of 6 autonomous AI agents for risk analysis and strategic advisory.</p>
+      <ul>
+        <li><strong>ComplianceGuard:</strong> Autonomous legal agent conducting automated compliance audits across 60+ Tunisian laws.</li>
+        <li><strong>Hybrid GraphRAG:</strong> Blended vector search (<code>Qdrant</code>) and knowledge graphs (<code>Neo4j</code>) with Corrective RAG (CRAG) web fallback to prevent hallucinations.</li>
+        <li><strong>Reasoning:</strong> Triangulation scoring and recursive language models (RLM) for legal synthesis.</li>
+      </ul>
+      <p><code>CrewAI</code> · <code>LangGraph</code> · <code>Neo4j</code> · <code>Qdrant</code> · <code>GraphRAG</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🤝 Multi-Agent Talent Platform · <a href="#">VEO</a></h4>
+      <p>Autonomous talent sourcing system orchestrating multiple AI agents to parse, score, and rank candidate profiles against weighted criteria.</p>
+      <ul>
+        <li><strong>Agent Swarm:</strong> Orchestrated <code>CrewAI</code> agents for candidate skill assessment and normalization.</li>
+        <li><strong>On-Premises LLMs:</strong> Deployed <code>LLaMA 4 Maverick</code> for offline parsing alongside Azure AI skill extraction and a responsive Next.js recruiter portal.</li>
+      </ul>
+      <p><code>FastAPI</code> · <code>Next.js</code> · <code>CrewAI</code> · <code>LLaMA 4</code> · <code>Azure AI</code> · <code>WebSockets</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🚑 Real-Time AI Emergency Response System</h4>
+      <p>Dual-agent system integrating real-time computer vision, vision-language models, and voice coaching for emergency protocols.</p>
+      <ul>
+        <li><strong>CPR Assistant:</strong> <code>YOLOv8</code> + <code>OpenCV</code> pose-estimation achieving <strong>&lt;100 ms</strong> feedback latency.</li>
+        <li><strong>Multimodal Triage:</strong> <code>SmolVLM</code> for automated accident footage analysis and alert dispatch.</li>
+        <li><strong>Voice AI:</strong> Full-duplex voice coaching via <code>Azure GPT-Realtime</code> with VAD.</li>
+      </ul>
+      <p><code>PyTorch</code> · <code>YOLOv8</code> · <code>SmolVLM</code> · <code>CrewAI</code> · <code>OpenCV</code> · <code>WebSockets</code></p>
+    </td>
+  </tr>
 </table>
-</div>
 
-<img src="./assets/divider.svg" width="100%" />
+---
 
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--           AI PROFICIENCY & KEY MILESTONES                       -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
+### 🛠️ Technical Stack & Core Competencies
 
-## 📊 Core AI Proficiency & Milestones
+<table>
+  <tr>
+    <td width="25%" valign="top"><strong>🧠 AI &amp; Agent Frameworks</strong></td>
+    <td>
+      <code>CrewAI</code> · <code>LangGraph</code> · <code>LangChain</code> · <code>GraphRAG</code> · <code>Corrective RAG (CRAG)</code> · <code>Agentic Workflows</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>⚡ Foundation Models &amp; LLMs</strong></td>
+    <td>
+      <code>Azure OpenAI</code> · <code>LLaMA 4 / 3</code> · <code>Groq (LPU Inference)</code> · <code>Ollama</code> · <code>Hugging Face</code> · <code>SmolVLM</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>🗄️ Vector Stores &amp; Graphs</strong></td>
+    <td>
+      <code>Qdrant</code> · <code>Neo4j (Knowledge Graphs)</code> · <code>PostgreSQL</code> · <code>BGE-M3</code> · <code>BM25</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>👁️ Computer Vision &amp; Core ML</strong></td>
+    <td>
+      <code>PyTorch</code> · <code>YOLOv8 (&lt;100ms)</code> · <code>OpenCV</code> · <code>Scikit-Learn</code> · <code>Pandas</code> · <code>NumPy</code> · <code>OCR Pipelines</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><strong>🌐 Backend &amp; Observability</strong></td>
+    <td>
+      <code>FastAPI</code> · <code>Django</code> · <code>Next.js</code> · <code>React</code> · <code>WebSockets</code> · <code>Docker</code> · <code>Langfuse</code> · <code>OpenTelemetry</code>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Competitive Hackathons & Awards
+
+| Award | Event / Competition | Focus Area |
+| :--- | :--- | :--- |
+| 🥇 **1st Place** | **AI Camera Challenge Hackathon** | Edge Computer Vision &amp; Real-time AI |
+| 🥈 **2nd Place** | **Hack for Smart Insurance with AI** *(Paris Dauphine × EY)* | Predictive AI &amp; Financial Risk Analysis |
+| 🥈 **2nd Place** | **TuniHack 10.0 Hackathon** | Intelligent Full-Stack System Design |
+| 🥈 **2nd Place** | **Astronomica 4.0 Ideathon** | Space &amp; Data Innovation |
+| 🏆 **Top 10 Finalist** | **Bal des Projets (ESPRIT)** | *Nexaura* (Legal GraphRAG) &amp; *PharmAI* (Medical AI) |
+
+---
+
+### 📜 Certifications
+
+* 🟢 **NVIDIA:** *Fundamentals of Deep Learning* · *Building Transformer-Based NLP Applications* · *Generative AI with Diffusion Models*
+* 🔵 **DeepLearning.AI:** *Multi AI Agent Systems with CrewAI* · *Practical Multi AI Agents &amp; Advanced Use Cases*
+* 🔴 **HTB Academy:** *Prompt Injection Attacks &amp; LLM Security*
+
+---
+
+### 📬 Let's Connect & Collaborate
+
+I'm always interested in discussing **Agentic AI architectures**, **RAG research**, and **open-source engineering**.
 
 <div align="center">
-  <img src="./assets/highlights_matrix.svg" width="100%" alt="AI Proficiency and Milestones Matrix" />
-</div>
-
-<img src="./assets/divider.svg" width="100%" />
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                       CERTIFICATIONS                            -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-## 📜 Certifications
-
-<div align="center">
-<p>
-<img src="https://img.shields.io/badge/NVIDIA-Fundamentals%20of%20Deep%20Learning-76B900?style=flat-square&logo=nvidia&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/NVIDIA-Transformer%20Based%20NLP-76B900?style=flat-square&logo=nvidia&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/NVIDIA-Generative%20AI%20with%20Diffusion%20Models-76B900?style=flat-square&logo=nvidia&logoColor=white" />
-</p>
-<p>
-<img src="https://img.shields.io/badge/DeepLearning.AI-Multi%20AI%20Agent%20Systems-0056D2?style=flat-square&logo=coursera&logoColor=white" />&nbsp;
-<img src="https://img.shields.io/badge/DeepLearning.AI-Advanced%20CrewAI%20Use%20Cases-0056D2?style=flat-square&logo=coursera&logoColor=white" />
-</p>
-<p>
-<img src="https://img.shields.io/badge/HTB%20Academy-Prompt%20Injection%20Attacks-9FEF00?style=flat-square&logo=hackthebox&logoColor=white" />
-</p>
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                     ANIMATED FOOTER                             -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-  <br/>
-  <img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
+  <a href="https://linkedin.com/in/youssef-ben-lallahom">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:youssefbenlallahom03@gmail.com">
+    <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
