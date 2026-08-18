@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100" viewBox="0 0 1200 100">
+  <defs>
+    <linearGradient id="footBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366F1">
+        <animate attributeName="stop-color" values="#6366F1;#A855F7;#3B82F6;#6366F1" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#EC4899;#8B5CF6;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#06B6D4">
+        <animate attributeName="stop-color" values="#06B6D4;#6366F1;#A855F7;#06B6D4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Wavy Path -->
+  <path d="M 0 50 Q 300 0 600 50 T 1200 50 L 1200 100 L 0 100 Z" fill="url(#footBg)" opacity="0.85">
+    <animate attributeName="d" values="M 0 50 Q 300 0 600 50 T 1200 50 L 1200 100 L 0 100 Z; M 0 50 Q 300 80 600 50 T 1200 50 L 1200 100 L 0 100 Z; M 0 50 Q 300 0 600 50 T 1200 50 L 1200 100 L 0 100 Z" dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>

@@ -1,157 +1,184 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="280" viewBox="0 0 1200 280">
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="320" viewBox="0 0 1200 320">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0D1117">
-        <animate attributeName="stop-color" values="#0D1117;#1a1040;#0D1117" dur="8s" repeatCount="indefinite"/>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#090D16">
+        <animate attributeName="stop-color" values="#090D16;#130c2e;#090D16" dur="10s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" style="stop-color:#1a1040">
-        <animate attributeName="stop-color" values="#1a1040;#0D1117;#1a1040" dur="8s" repeatCount="indefinite"/>
+      <stop offset="50%" style="stop-color:#130c2e">
+        <animate attributeName="stop-color" values="#130c2e;#0d1430;#130c2e" dur="10s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" style="stop-color:#0f1729">
-        <animate attributeName="stop-color" values="#0f1729;#1a1040;#0f1729" dur="8s" repeatCount="indefinite"/>
+      <stop offset="100%" style="stop-color:#080c1a">
+        <animate attributeName="stop-color" values="#080c1a;#130c2e;#080c1a" dur="10s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
+
+    <!-- Text Multi-color shifting gradient -->
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#A855F7">
-        <animate attributeName="stop-color" values="#A855F7;#6366F1;#818CF8;#A855F7" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0%" style="stop-color:#C084FC">
+        <animate attributeName="stop-color" values="#C084FC;#60A5FA;#818CF8;#34D399;#C084FC" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="50%" style="stop-color:#6366F1">
-        <animate attributeName="stop-color" values="#6366F1;#818CF8;#A855F7;#6366F1" dur="6s" repeatCount="indefinite"/>
+      <stop offset="50%" style="stop-color:#818CF8">
+        <animate attributeName="stop-color" values="#818CF8;#34D399;#C084FC;#60A5FA;#818CF8" dur="8s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="100%" style="stop-color:#818CF8">
-        <animate attributeName="stop-color" values="#818CF8;#A855F7;#6366F1;#818CF8" dur="6s" repeatCount="indefinite"/>
+      <stop offset="100%" style="stop-color:#60A5FA">
+        <animate attributeName="stop-color" values="#60A5FA;#C084FC;#60A5FA;#818CF8;#60A5FA" dur="8s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+
+    <linearGradient id="cyanPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06B6D4"/>
+      <stop offset="50%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#EC4899"/>
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
       <feMerge>
         <feMergeNode in="coloredBlur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="softGlow">
-      <feGaussianBlur stdDeviation="8" result="blur"/>
+
+    <filter id="strongGlow">
+      <feGaussianBlur stdDeviation="6" result="blur1"/>
+      <feGaussianBlur stdDeviation="12" result="blur2"/>
       <feMerge>
-        <feMergeNode in="blur"/>
+        <feMergeNode in="blur2"/>
+        <feMergeNode in="blur1"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
+
+    <!-- Cyber Grid Pattern -->
+    <pattern id="cyberGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#6366F1" stroke-width="0.5" opacity="0.08"/>
+      <circle cx="40" cy="0" r="1" fill="#A855F7" opacity="0.3"/>
+    </pattern>
   </defs>
 
   <!-- Background -->
-  <rect width="100%" height="100%" fill="url(#bg)" rx="0"/>
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+  <rect width="100%" height="100%" fill="url(#cyberGrid)"/>
 
-  <!-- Grid pattern -->
-  <g opacity="0.04">
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(60,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(120,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(180,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(240,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(300,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(360,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(420,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(480,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(540,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(600,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(660,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(720,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(780,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(840,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(900,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(960,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1020,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1080,0)"/>
-    <line x1="0" y1="0" x2="0" y2="280" stroke="#A855F7" stroke-width="0.5" transform="translate(1140,0)"/>
-    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,40)"/>
-    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,100)"/>
-    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,160)"/>
-    <line x1="0" y1="0" x2="1200" y2="0" stroke="#A855F7" stroke-width="0.5" transform="translate(0,220)"/>
+  <!-- Glowing Constellation / Neural Nodes Connection Lines -->
+  <g opacity="0.25">
+    <line x1="150" y1="80" x2="350" y2="120" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="350" y1="120" x2="600" y2="70" stroke="#A855F7" stroke-width="1" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="2.5s" repeatCount="indefinite"/>
+    </line>
+    <line x1="600" y1="70" x2="850" y2="130" stroke="#06B6D4" stroke-width="1" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="20;0" dur="2s" repeatCount="indefinite"/>
+    </line>
+    <line x1="850" y1="130" x2="1050" y2="90" stroke="#818CF8" stroke-width="1" stroke-dasharray="4 4">
+      <animate attributeName="stroke-dashoffset" values="0;20" dur="3s" repeatCount="indefinite"/>
+    </line>
+    <line x1="250" y1="240" x2="450" y2="200" stroke="#EC4899" stroke-width="1" opacity="0.4"/>
+    <line x1="750" y1="210" x2="980" y2="250" stroke="#34D399" stroke-width="1" opacity="0.4"/>
   </g>
 
-  <!-- Floating particles -->
-  <circle cx="100" cy="50" r="2" fill="#A855F7" opacity="0.6">
-    <animate attributeName="cy" values="50;30;50" dur="4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.6;0.2;0.6" dur="4s" repeatCount="indefinite"/>
+  <!-- Floating Glowing Neural Nodes -->
+  <circle cx="150" cy="80" r="3" fill="#60A5FA" filter="url(#glow)">
+    <animate attributeName="cy" values="80;65;80" dur="5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="250" cy="200" r="1.5" fill="#6366F1" opacity="0.5">
-    <animate attributeName="cy" values="200;180;200" dur="5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0.15;0.5" dur="5s" repeatCount="indefinite"/>
+  <circle cx="350" cy="120" r="4" fill="#A855F7" filter="url(#glow)">
+    <animate attributeName="cy" values="120;105;120" dur="4s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="400" cy="80" r="2.5" fill="#818CF8" opacity="0.4">
-    <animate attributeName="cy" values="80;55;80" dur="6s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="6s" repeatCount="indefinite"/>
+  <circle cx="600" cy="70" r="4.5" fill="#C084FC" filter="url(#glow)">
+    <animate attributeName="cy" values="70;55;70" dur="6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="700" cy="230" r="1.8" fill="#A855F7" opacity="0.5">
-    <animate attributeName="cy" values="230;210;230" dur="4.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="4.5s" repeatCount="indefinite"/>
+  <circle cx="850" cy="130" r="3.5" fill="#06B6D4" filter="url(#glow)">
+    <animate attributeName="cy" values="130;115;130" dur="4.5s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="900" cy="60" r="2" fill="#6366F1" opacity="0.4">
-    <animate attributeName="cy" values="60;40;60" dur="5.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.4;0.1;0.4" dur="5.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1050" cy="180" r="1.5" fill="#818CF8" opacity="0.5">
-    <animate attributeName="cy" values="180;160;180" dur="3.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.5;0.2;0.5" dur="3.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="150" cy="140" r="1" fill="#C084FC" opacity="0.3">
-    <animate attributeName="cy" values="140;125;140" dur="7s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="550" cy="40" r="1.8" fill="#A78BFA" opacity="0.35">
-    <animate attributeName="cy" values="40;25;40" dur="4s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1100" cy="100" r="1.2" fill="#C084FC" opacity="0.3">
-    <animate attributeName="cy" values="100;85;100" dur="6s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="800" cy="140" r="2" fill="#7C3AED" opacity="0.25">
-    <animate attributeName="cy" values="140;120;140" dur="5s" repeatCount="indefinite"/>
+  <circle cx="1050" cy="90" r="3" fill="#818CF8" filter="url(#glow)">
+    <animate attributeName="cy" values="90;75;90" dur="5.5s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Horizontal glowing line -->
-  <line x1="200" y1="170" x2="1000" y2="170" stroke="url(#textGrad)" stroke-width="0.8" opacity="0.3">
-    <animate attributeName="opacity" values="0.1;0.35;0.1" dur="4s" repeatCount="indefinite"/>
-  </line>
-
-  <!-- Name text with glow -->
-  <text x="600" y="95" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="48" font-weight="700" fill="url(#textGrad)" filter="url(#glow)">
-    Youssef Ben Lallahom
-    <animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/>
-  </text>
-
-  <!-- Role subtitle -->
-  <text x="600" y="140" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" fill="#C9D1D9" opacity="0" letter-spacing="2">
-    AI Engineering Student  ·  ESPRIT, Tunisia
-    <animate attributeName="opacity" values="0;0;0.85" dur="2.5s" fill="freeze"/>
-  </text>
-
-  <!-- Tagline -->
-  <text x="600" y="200" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14" fill="#A855F7" opacity="0" letter-spacing="1">
-    RAG Copilots  ·  Multi-Agent Systems  ·  LLM Orchestration  ·  Agentic RAG
-    <animate attributeName="opacity" values="0;0;0;0.9" dur="3.5s" fill="freeze"/>
-  </text>
-
-  <!-- Tech tags -->
-  <g opacity="0">
-    <animate attributeName="opacity" values="0;0;0;0;0.7" dur="4.5s" fill="freeze"/>
-
-    <rect x="280" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="320" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">CrewAI</text>
-
-    <rect x="380" y="225" width="95" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="427" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">LangGraph</text>
-
-    <rect x="495" y="225" width="95" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="542" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">GraphRAG</text>
-
-    <rect x="610" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="650" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Qdrant</text>
-
-    <rect x="710" y="225" width="100" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="760" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Azure OpenAI</text>
-
-    <rect x="830" y="225" width="80" height="24" rx="12" fill="none" stroke="#6366F1" stroke-width="0.8" opacity="0.5"/>
-    <text x="870" y="241" text-anchor="middle" font-family="monospace" font-size="11" fill="#818CF8">Python</text>
+  <!-- Live Pulse Status Badge (Top Right) -->
+  <g transform="translate(870, 30)">
+    <rect width="260" height="32" rx="16" fill="#111827" stroke="#374151" stroke-width="1" opacity="0.9"/>
+    <circle cx="20" cy="16" r="5" fill="#10B981">
+      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="20" cy="16" r="9" fill="none" stroke="#10B981" stroke-width="1" opacity="0.5">
+      <animate attributeName="r" values="5;12;5" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="35" y="21" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E5E7EB">
+      BUILDING GENAI SYSTEMS
+    </text>
   </g>
 
-  <!-- Bottom gradient fade -->
-  <rect y="260" width="100%" height="20" fill="url(#bg)" opacity="0.8"/>
+  <!-- Animated Main Title -->
+  <g transform="translate(600, 115)">
+    <text text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="url(#textGrad)" filter="url(#glow)" letter-spacing="1">
+      Youssef Ben Lallahom
+    </text>
+  </g>
+
+  <!-- Subtitle with Terminal Style -->
+  <g transform="translate(600, 160)">
+    <text text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="17" fill="#9CA3AF" font-weight="500" letter-spacing="2">
+      AI ENGINEERING STUDENT @ <tspan fill="#A855F7" font-weight="700">ESPRIT</tspan> · TUNISIA 🇹🇳
+    </text>
+  </g>
+
+  <!-- Dynamic Core Specialty Line -->
+  <g transform="translate(600, 205)">
+    <text text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="14.5" fill="#06B6D4" font-weight="600" letter-spacing="1">
+      <tspan fill="#C084FC">RAG Copilots</tspan> · <tspan fill="#818CF8">Multi-Agent Orchestration</tspan> · <tspan fill="#34D399">GraphRAG</tspan> · <tspan fill="#F472B6">Computer Vision</tspan>
+    </text>
+  </g>
+
+  <!-- Glowing Interactive Tech Badges Array -->
+  <g transform="translate(190, 245)">
+    <!-- Badge 1: CrewAI -->
+    <g transform="translate(0, 0)">
+      <rect width="120" height="30" rx="15" fill="#1E1B4B" stroke="#6366F1" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#818CF8"/>
+      <text x="65" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">CrewAI</text>
+    </g>
+
+    <!-- Badge 2: LangGraph -->
+    <g transform="translate(132, 0)">
+      <rect width="135" height="30" rx="15" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#C084FC"/>
+      <text x="73" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">LangGraph</text>
+    </g>
+
+    <!-- Badge 3: GraphRAG & CRAG -->
+    <g transform="translate(279, 0)">
+      <rect width="145" height="30" rx="15" fill="#1E1B4B" stroke="#06B6D4" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#22D3EE"/>
+      <text x="80" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">GraphRAG / CRAG</text>
+    </g>
+
+    <!-- Badge 4: Qdrant Vector DB -->
+    <g transform="translate(436, 0)">
+      <rect width="125" height="30" rx="15" fill="#1E1B4B" stroke="#EC4899" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#F472B6"/>
+      <text x="70" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">Qdrant DB</text>
+    </g>
+
+    <!-- Badge 5: Azure OpenAI -->
+    <g transform="translate(573, 0)">
+      <rect width="135" height="30" rx="15" fill="#1E1B4B" stroke="#3B82F6" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#60A5FA"/>
+      <text x="74" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">Azure OpenAI</text>
+    </g>
+
+    <!-- Badge 6: YOLOv8 / CV -->
+    <g transform="translate(720, 0)">
+      <rect width="115" height="30" rx="15" fill="#1E1B4B" stroke="#10B981" stroke-width="1" opacity="0.8"/>
+      <circle cx="16" cy="15" r="4" fill="#34D399"/>
+      <text x="63" y="19.5" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="600" fill="#E0E7FF">YOLOv8 CV</text>
+    </g>
+  </g>
+
+  <!-- Bottom Accent Beam -->
+  <line x1="0" y1="319" x2="1200" y2="319" stroke="url(#cyanPurple)" stroke-width="2"/>
 </svg>

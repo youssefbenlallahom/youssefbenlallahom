@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="340" viewBox="0 0 1000 340">
+  <defs>
+    <!-- Terminal Background Gradient -->
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1117"/>
+      <stop offset="100%" style="stop-color:#161B22"/>
+    </linearGradient>
+
+    <!-- Header bar gradient -->
+    <linearGradient id="termHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1F2937"/>
+      <stop offset="100%" style="stop-color:#111827"/>
+    </linearGradient>
+
+    <!-- Glow for terminal accents -->
+    <filter id="cyanGlow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Terminal Window Shell -->
+  <rect x="10" y="10" width="980" height="320" rx="12" fill="url(#termBg)" stroke="#30363D" stroke-width="1.5"/>
+
+  <!-- Window Header Bar -->
+  <path d="M 10 22 C 10 15 15 10 22 10 L 978 10 C 985 10 990 15 990 22 L 990 48 L 10 48 Z" fill="url(#termHeader)" stroke="#30363D" stroke-width="1"/>
+
+  <!-- macOS Style Window Controls -->
+  <circle cx="35" cy="29" r="6" fill="#EF4444"/>
+  <circle cx="55" cy="29" r="6" fill="#F59E0B"/>
+  <circle cx="75" cy="29" r="6" fill="#10B981"/>
+
+  <!-- Terminal Title -->
+  <text x="500" y="34" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" fill="#8B949E" font-weight="600">
+    ⚡ youssef@nexus: ~/autonomous-agent-core (python 3.12)
+  </text>
+
+  <!-- Terminal Content Lines -->
+  <g font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13" font-weight="500">
+    
+    <!-- Command 1 -->
+    <g transform="translate(40, 80)">
+      <text fill="#A855F7" font-weight="700">youssef@esprit:~$</text>
+      <text x="170" fill="#F3F4F6">initialize_agent_core --target="Enterprise GenAI &amp; RAG"</text>
+    </g>
+
+    <!-- Output 1 -->
+    <g transform="translate(40, 110)">
+      <text fill="#10B981">[OK]</text>
+      <text x="45" fill="#9CA3AF">Loaded Architectures:</text>
+      <text x="220" fill="#60A5FA">[GraphRAG, Corrective RAG (CRAG), Multi-Agent Swarms (CrewAI)]</text>
+    </g>
+
+    <!-- Output 2 -->
+    <g transform="translate(40, 140)">
+      <text fill="#10B981">[OK]</text>
+      <text x="45" fill="#9CA3AF">Vector &amp; Graph Engines:</text>
+      <text x="245" fill="#C084FC">Qdrant Vector DB · Neo4j Knowledge Graph · BGE-M3 · BM25</text>
+    </g>
+
+    <!-- Output 3 -->
+    <g transform="translate(40, 170)">
+      <text fill="#10B981">[OK]</text>
+      <text x="45" fill="#9CA3AF">Real-Time Vision &amp; LLMs:</text>
+      <text x="250" fill="#34D399">YOLOv8 (&lt;100ms) · SmolVLM · Azure OpenAI · Groq (LPU)</text>
+    </g>
+
+    <!-- Output 4 -->
+    <g transform="translate(40, 200)">
+      <text fill="#10B981">[OK]</text>
+      <text x="45" fill="#9CA3AF">Production Provenance:</text>
+      <text x="235" fill="#F472B6">EY RAG Copilot · Nexaura Boardroom · VEO Recruiter AI</text>
+    </g>
+
+    <!-- Divider line inside terminal -->
+    <line x1="40" y1="225" x2="940" y2="225" stroke="#30363D" stroke-width="1" stroke-dasharray="6 4"/>
+
+    <!-- Dynamic Status Output -->
+    <g transform="translate(40, 255)">
+      <text fill="#F59E0B">● STATUS:</text>
+      <text x="90" fill="#E5E7EB">Autonomous Agent System Ready &amp; Listening for Intelligent Workflows</text>
+    </g>
+
+    <!-- Command Prompt with Animated Blinking Cursor -->
+    <g transform="translate(40, 288)">
+      <text fill="#A855F7" font-weight="700">youssef@esprit:~$</text>
+      <text x="170" fill="#38BDF8">start_copilot --autonomous</text>
+      
+      <!-- Blinking Cursor -->
+      <rect x="385" y="-12" width="8" height="15" fill="#A855F7">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>
