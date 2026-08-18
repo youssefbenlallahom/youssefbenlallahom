@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=70&lines=AI+Engineer+%F0%9F%A4%96+%7C+RAG+%26+LLM+Specialist;Multi-Agent+Systems+%F0%9F%A7%A0+%7C+Computer+Vision;Building+the+future%2C+one+model+at+a+time+%F0%9F%9A%80)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&repeat=true&width=650&height=28&lines=GenAI+Engineer+%E2%9A%A1+Crafting+RAG+Copilots+%26+Agentic+Systems;LLM+Orchestration+%C2%B7+Multi-Agent+AI+%C2%B7+Retrieval-Augmented+Generation;CrewAI+%C2%B7+LangGraph+%C2%B7+GraphRAG+%C2%B7+Agentic+RAG+%C2%B7+Azure+OpenAI)](https://git.io/typing-svg)
 
 <br/>
 
@@ -15,9 +15,9 @@
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Technologist.png" alt="Technologist" width="28" /> &nbsp;About Me
+## 🧑‍💻 About Me
 
-<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Robot.png" alt="Robot" width="120" />
+
 
 ```yaml
 name: Youssef Ben Lallahom
@@ -45,7 +45,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" alt="Tools" width="28" /> &nbsp;Tech Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
@@ -99,7 +99,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="28" /> &nbsp;Featured Projects
+## 🚀 Featured Projects
 
 <div align="center">
 <table>
@@ -170,7 +170,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Scroll.png" alt="Scroll" width="28" /> &nbsp;Certifications
+## 📜 Certifications
 
 <div align="center">
 <p>
@@ -189,7 +189,7 @@ fun_fact: "I debug in my dreams 🧠💤"
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" alt="Stats" width="28" /> &nbsp;GitHub Analytics
+## 📊 GitHub Analytics
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=youssefbenlallahom&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=6366F1&text_color=C9D1D9&ring_color=A855F7" alt="GitHub Stats" />
@@ -199,12 +199,12 @@ fun_fact: "I debug in my dreams 🧠💤"
 <br/>
 
 <div align="center">
-  <img width="60%" src="https://github-readme-streak-stats.herokuapp.com?user=youssefbenlallahom&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=6366F1&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub Streak" />
+  <img width="60%" src="https://streak-stats.demolab.com?user=youssefbenlallahom&theme=tokyonight&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=6366F1&currStreakLabel=A855F7&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=6B7280" alt="GitHub Streak" />
 </div>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Snake.png" alt="Snake" width="28" /> &nbsp;Contribution Graph
+## 🐍 Contribution Graph
 
 <div align="center">
   <picture>
